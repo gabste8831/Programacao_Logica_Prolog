@@ -82,8 +82,8 @@ Este cenário testa todas as 4 regras de promoção simultaneamente.
    - TOTAL A PAGAR:.. R$ 45.75
 ```
 
-## Exemplo de Entrada e Saída (Teste Completo)
+**3. Visualização do Exemplo Acima, pelo Sistema:**
 
-Este cenário testa todas as 4 regras de promoção simultaneamente.
+<img width="2000" height="1000" alt="Design sem nome" src="https://github.com/user-attachments/assets/f07c3a0e-8bd7-4123-83db-373f4eb8c656" />
 
-**1. Entradas do Usuário (Inputs):**
+
